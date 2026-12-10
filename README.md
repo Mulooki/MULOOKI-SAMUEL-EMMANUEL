@@ -18,7 +18,7 @@
 | Project | What it does |
 |---|---|
 | [Hostel Connect Uganda](https://github.com/Mulooki/HOSTEL-CONNECT-UGANDA) | Helps university students in Uganda compare hostels by price, area and facilities |
-| The Bremaz Fashion House(client work) | Multi-page luxury editorial website with a searchable price table and order form |
+| [BREMA-FASHIONS](https://github.com/Mulooki/BREMA-FASHIONS) | Multi-page luxury editorial website with a searchable price table and order form |
 | [Malachi Printing Platform](https://github.com/Mulooki/MALACHI-PRINTING-WEBSITE) | Full-stack site with ordering, order tracking, invoices, quotes and an admin dashboard |
 
 🛠️ Tech stack
